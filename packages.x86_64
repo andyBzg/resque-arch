@@ -37,6 +37,7 @@ grml-zsh-config
 grub
 hdparm
 htop
+hyperv
 intel-ucode
 inxi
 iotop
@@ -69,12 +70,12 @@ mtr
 nano
 nbd
 ncdu
-networkmanager
 nfs-utils
 nmap
 ntfs-3g
 nvme-cli
 open-iscsi
+open-vm-tools
 openbsd-netcat
 openconnect
 openssh
@@ -114,9 +115,11 @@ usb_modeswitch
 usbmuxd
 usbutils
 vim
+virtualbox-guest-utils-nox
 wget
 whois
 wireless-regdb
+wol
 xdg-utils
 xfsprogs
 zsh
